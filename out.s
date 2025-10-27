@@ -1,0 +1,29 @@
+;; ---- MiniPy Pseudo Assembly ----
+LOAD_CONST 0
+STORE i
+LOAD_CONST 0
+STORE sum
+LABEL while_start_0
+LOAD i
+PUSH
+LOAD_CONST 5
+POP R1
+CMP_LT R1
+JZ while_end_0
+LOAD sum
+PUSH
+LOAD i
+POP R1
+ADD R1
+STORE sum
+LOAD i
+PUSH
+LOAD_CONST 1
+POP R1
+ADD R1
+STORE i
+JMP while_start_0
+LABEL while_end_0
+LOAD sum
+PRINT
+HALT
