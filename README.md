@@ -69,8 +69,12 @@ make clean
 make
 ./mini tests/test_if.mpy
 
-output => gcc out.s -o out -no-pie
-assembly code output => cat out.s
+output => 
+gcc out.s -o out -no-pie
+./out
+
+assembly code output => 
+cat out.s
 
 ```
 
