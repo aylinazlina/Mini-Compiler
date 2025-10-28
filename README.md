@@ -39,7 +39,11 @@ a = 5;
 b = 3;
 c = a + b;
 print(c);
+```
 
+
+## 🚀 Example Output (MiniPy code)
+```
 
 ;; ---- MiniPy Pseudo Assembly ----
 LOAD_CONST 5
@@ -57,3 +61,18 @@ PRINT
 HALT
 
 ```
+
+
+## ✅  Build and Run
+```
+make clean
+make
+./mini tests/test_if.mpy
+
+output => gcc out.s -o out -no-pie
+assembly code output => cat out.s
+
+```
+
+
+
